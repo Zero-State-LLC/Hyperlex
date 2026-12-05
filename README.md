@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/scrimshawlife-ctrl/Hyperlex/actions/workflows/hermes-evals.yml"><img src="https://img.shields.io/github/actions/workflow/status/scrimshawlife-ctrl/Hyperlex/hermes-evals.yml?branch=main&label=skill%20ci&logo=github" alt="Skill CI"></a>
-  <a href="https://github.com/scrimshawlife-ctrl/Hyperlex/actions/workflows/docs.yml"><img src="https://img.shields.io/github/actions/workflow/status/scrimshawlife-ctrl/Hyperlex/docs.yml?branch=main&label=docs&logo=github" alt="Docs CI"></a>
-  <a href="https://scrimshawlife-ctrl.github.io/Hyperlex/"><img src="https://img.shields.io/badge/docs-GitHub%20Pages-0d9488?logo=markdown" alt="Docs"></a>
+  <a href="https://github.com/Zero-State-LLC/Hyperlex/actions/workflows/hermes-evals.yml"><img src="https://img.shields.io/github/actions/workflow/status/Zero-State-LLC/Hyperlex/hermes-evals.yml?branch=main&label=skill%20ci&logo=github" alt="Skill CI"></a>
+  <a href="https://github.com/Zero-State-LLC/Hyperlex/actions/workflows/docs.yml"><img src="https://img.shields.io/github/actions/workflow/status/Zero-State-LLC/Hyperlex/docs.yml?branch=main&label=docs&logo=github" alt="Docs CI"></a>
+  <a href="https://zero-state-llc.github.io/Hyperlex/"><img src="https://img.shields.io/badge/docs-GitHub%20Pages-0d9488?logo=markdown" alt="Docs"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-LicenseRef-Zero-State-Proprietary-1.0-blue.svg" alt="License: LicenseRef-Zero-State-Proprietary-1.0"></a>
   <a href="./VERSION"><img src="https://img.shields.io/badge/version-0.4.0-informational" alt="Version 0.4.0"></a>
   <img src="https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-3776AB?logo=python&logoColor=white" alt="Python">
@@ -22,12 +22,12 @@
 </p>
 
 <p align="center">
-  <a href="https://scrimshawlife-ctrl.github.io/Hyperlex/">Home</a> ·
-  <a href="https://scrimshawlife-ctrl.github.io/Hyperlex/start/quickstart/">Quickstart</a> ·
-  <a href="https://scrimshawlife-ctrl.github.io/Hyperlex/start/see-it-work/">See it work</a> ·
-  <a href="https://scrimshawlife-ctrl.github.io/Hyperlex/commands/">Commands</a> ·
-  <a href="https://scrimshawlife-ctrl.github.io/Hyperlex/operator-loop/">Operator loop</a> ·
-  <a href="https://scrimshawlife-ctrl.github.io/Hyperlex/archive/">Run history</a> ·
+  <a href="https://zero-state-llc.github.io/Hyperlex/">Home</a> ·
+  <a href="https://zero-state-llc.github.io/Hyperlex/start/quickstart/">Quickstart</a> ·
+  <a href="https://zero-state-llc.github.io/Hyperlex/start/see-it-work/">See it work</a> ·
+  <a href="https://zero-state-llc.github.io/Hyperlex/commands/">Commands</a> ·
+  <a href="https://zero-state-llc.github.io/Hyperlex/operator-loop/">Operator loop</a> ·
+  <a href="https://zero-state-llc.github.io/Hyperlex/archive/">Run history</a> ·
   <a href="./STATUS.md">Status</a>
 </p>
 
@@ -369,7 +369,7 @@ from hyperlex.compat.abraxas import to_brier_ledger_entry, list_hlx_runes
 
 | Resource | Purpose |
 |----------|---------|
-| [docs site](https://scrimshawlife-ctrl.github.io/Hyperlex/) | Workbench + run history |
+| [docs site](https://zero-state-llc.github.io/Hyperlex/) | Workbench + run history |
 | [docs/operator-loop.md](./docs/operator-loop.md) | Recommended burn-in |
 | [docs/commands.md](./docs/commands.md) | Command map |
 | [docs/modules/ingest.md](./docs/modules/ingest.md) | Routes & provenance |
