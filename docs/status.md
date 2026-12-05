@@ -11,7 +11,7 @@
 **Claude (optional):** `bash install.sh --claude` → `~/.claude/skills/hyperlex`  
 **Track:** Phases 0–4 complete · Phase 5.0–5.3 · Pages static run history · Spec 007 SHADOW encoder on main
 
-This file is the operator snapshot. The docs site copies it to [status](https://scrimshawlife-ctrl.github.io/Hyperlex/status/). Do not treat it as a Hub card or a Brier score.
+This file is the operator snapshot. The docs site copies it to [status](https://zero-state-llc.github.io/Hyperlex/status/). Do not treat it as a Hub card or a Brier score.
 
 ## Trajectory
 
@@ -65,10 +65,10 @@ Spark trains from the **local SoT** / `export --include-live`, not from the trac
 
 Spark procedure (bring-up, not a product card):
 
-- [SPARK-BRINGUP.md](https://github.com/scrimshawlife-ctrl/Hyperlex/blob/main/specs/007-hyperlexical-model/SPARK-BRINGUP.md) (#28)
+- [SPARK-BRINGUP.md](https://github.com/Zero-State-LLC/Hyperlex/blob/main/specs/007-hyperlexical-model/SPARK-BRINGUP.md) (#28)
 - [AARON-SPARK-TRAIN.md](https://github.com/scrimshawlife-ctrl/Hyperlex/blob/main/specs/007-hyperlexical-model/AARON-SPARK-TRAIN.md)
-- [HERMES-SPARK-RUN.md](https://github.com/scrimshawlife-ctrl/Hyperlex/blob/main/specs/007-hyperlexical-model/HERMES-SPARK-RUN.md)
-- A5 milestones / engineering (#33): [milestones.md](https://github.com/scrimshawlife-ctrl/Hyperlex/blob/main/specs/007-hyperlexical-model/milestones.md)
+- [HERMES-SPARK-RUN.md](https://github.com/Zero-State-LLC/Hyperlex/blob/main/specs/007-hyperlexical-model/HERMES-SPARK-RUN.md)
+- A5 milestones / engineering (#33): [milestones.md](https://github.com/Zero-State-LLC/Hyperlex/blob/main/specs/007-hyperlexical-model/milestones.md)
 - Live-split coerce (#38) is on `main` (`lexical_split` in the export path)
 
 Pages overview: [SHADOW encoder (007)](shadow-hyperlexical.md)

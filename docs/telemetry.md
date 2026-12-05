@@ -196,7 +196,7 @@ $HLX archive-export --phase5 /tmp/p5.json --history --snapshot-id "phase5-atoms-
 
 Commit `docs/archive/` and push — docs workflow rebuilds the site.
 
-Site: [scrimshawlife-ctrl.github.io/Hyperlex](https://scrimshawlife-ctrl.github.io/Hyperlex/)
+Site: [zero-state-llc.github.io/Hyperlex](https://zero-state-llc.github.io/Hyperlex/)
 
 <p class="hlx-posture">
 pipeline = auto · Brier requires settlement · vector ≠ probability · primary store ~/.hyperlex
